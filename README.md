@@ -1,70 +1,104 @@
-# Getting Started with Create React App
+# React Alert Button
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a **React project** that demonstrates a simple button component. When clicked, the button shows an **alert message**. It's a beginner-friendly example to learn **event handling in React**.
+
+---
+
+## Features
+
+* Functional React component (`AlertButton`)
+* Displays a button that shows an alert on click
+* Easy to customize
+
+---
+
+## Preview
+
+Clicking the button shows:
+
+```
+Hello from React!
+```
+
+---
+
+## Getting Started
+
+Follow these steps to run the project locally:
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/your-username/react-alert-button.git
+```
+
+2. **Navigate to the project folder:**
+
+```bash
+cd react-alert-button
+```
+
+3. **Install dependencies:**
+
+```bash
+npm install
+```
+
+4. **Run the project:**
+
+```bash
+npm start
+```
+
+The app will open in your default browser at [http://localhost:3000](http://localhost:3000). Click the **Click Me** button to see the alert.
+
+---
+
+## Customization
+
+You can change the alert message inside the `AlertButton.js` component:
+
+```javascript
+const handleClick = () => {
+  alert("Your custom message here!");
+};
+```
+
+Or make it dynamic using props:
+
+```javascript
+<AlertButton message="Hello from React!" />
+```
+
+---
 
 ## Available Scripts
 
 In the project directory, you can run:
 
-### `npm start`
+* **`npm start`**: Runs the app in development mode.
+* **`npm test`**: Launches the test runner in interactive watch mode.
+* **`npm run build`**: Builds the app for production to the `build` folder.
+* **`npm run eject`**: Ejects the project configuration (one-way operation).
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+For more details, see the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
 ## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+* [React Documentation](https://reactjs.org/)
+* [Create React App Docs](https://facebook.github.io/create-react-app/docs/getting-started)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## Owner
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* Developed and maintained by **Amna Mohsin**
+* For collaborations or inquiries, connect on [LinkedIn](https://www.linkedin.com/in/amna-m98/)
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## License
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This project is open-source and free to use.
